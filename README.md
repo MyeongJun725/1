@@ -1,3 +1,4 @@
 # First heading
 ## Second heading
-### THIRD HEADING
+### THIRD heading
+example
